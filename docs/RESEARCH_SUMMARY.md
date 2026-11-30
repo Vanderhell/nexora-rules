@@ -2,8 +2,8 @@
 
 # Research summary — nexora-rules
 
-Original research is closed. No new research is part of packaging.
+The findings summarize the completed experiments; no conclusions beyond the retained evidence are claimed.
 
-Historical host validation PASS according to assessment; hardware validation partial; scientific result inconclusive.
+Retained host records report PASS, hardware validation is partial, and scientific results were inconclusive.
 
 Do not generalize workload-specific findings. Production and experimental variants are separated in the build; historical local evidence is not rewritten.
