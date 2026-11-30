@@ -6,4 +6,4 @@ The findings summarize the completed experiments; no conclusions beyond the reta
 
 Retained host records report PASS, hardware validation is partial, and scientific results were inconclusive.
 
-Do not generalize workload-specific findings. Production and experimental variants are separated in the build; historical local evidence is not rewritten.
+Interpret results only within their tested workloads. Experimental mechanisms are separate from the production library.
