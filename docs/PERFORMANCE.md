@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Performance — nexora-rules
 
 No missing values are estimated. Consult retained closure records for named platform/workload figures; unspecified RAM, code footprint, stack and latency are NOT MEASURED.

@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Limitations — nexora-rules
 
 Learned co-occurrence is association, not causation. Representable relationships are bounded by configuration and capacity.

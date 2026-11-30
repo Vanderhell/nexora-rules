@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Research summary — nexora-rules
 
 Original research is closed. No new research is part of packaging.

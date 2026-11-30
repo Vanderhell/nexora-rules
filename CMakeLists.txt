@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 cmake_minimum_required(VERSION 3.16)
 project(nexora-rules VERSION 0.1.0 LANGUAGES C)
 
@@ -18,7 +19,7 @@ add_library(nexora_rules
 )
 add_library(nexora::rules ALIAS nexora_rules)
 add_library(constraint_engine ALIAS nexora_rules)
-set_target_properties(nexora_rules PROPERTIES EXPORT_NAME rules)
+set_target_properties(nexora_rules PROPERTIES EXPORT_NAME rules INTERFACE_NEXORA_LICENSE "Apache-2.0")
 target_include_directories(nexora_rules
   PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
