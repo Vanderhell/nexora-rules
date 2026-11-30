@@ -6,6 +6,12 @@ Public headers in `include/` are normative for signatures, constants, and parame
 
 Initialize using the public API and provide buffers with the sizes and alignment it requires. Nullability, lengths, identifiers, integer ranges, and configuration must follow header validation rules. Check every return status. Output and state mutation on failure are unspecified unless function documentation or retained tests establish otherwise.
 
+## Implemented configuration bounds
+
+- `feature_count` 2–64; `max_training_samples` 1–1,000,000; `min_support` 1–max samples; `max_rules` 1–512. Violation/co-occurrence denominators are 1–1000 and numerators cannot exceed their denominators. Configured thresholds describe association statistics, not causality.
+
+The public header remains authoritative for return values and any additional input validity constraints.
+
 ## Memory and capacity
 
 The caller owns context, work, input, and output memory. Use sizing APIs and alignment rules where provided; do not infer smaller requirements. Production code has no intended internal heap fallback. Total application RAM also includes caller buffers, stack, and application state. Missing measurements are NOT MEASURED.
